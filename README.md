@@ -1,0 +1,24 @@
+<h1 align="center">Shovelcheco</h1>
+
+<p align="center">
+  <b>Medicina @ UNIVASF</b> 🇧🇷<br>
+  Faço ferramentas que eu mesmo uso. Às vezes alguém mais usa também.
+</p>
+
+---
+
+### 🩺 Saúde
+
+**[Pré-Natal PNZ](https://prenatalpnz.com.br)**: guia de consulta rápida para o pré-natal de risco habitual na Atenção Primária.
+
+### 🛠️ Projetos pessoais
+
+| | |
+|---|---|
+| **[Verso](https://github.com/shovelcheco2/verso)** | Letras sincronizadas para o Spotify, com fila, busca e playlists. Roda no navegador e no Android Auto. [Abrir →](https://shovelcheco2.github.io/verso/) |
+| **[Mosaico](https://github.com/shovelcheco2/mosaico)** | Slideshow em mosaico de fotos e vídeos para Linux, sem cortar nada. |
+| **[NotePlain](https://github.com/shovelcheco2/noteplain)** | Editor de texto puro e minimalista. Suas notas são arquivos `.txt`, nada mais. |
+
+---
+
+<p align="center"><sub>Construindo coisas que ninguém precisa, principalmente eu.</sub></p>
