@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Médico · UNIVASF</b> 🇧🇷<br>
-  Faço ferramentas que eu mesmo uso. Às vezes alguém mais usa também.
+  Programo nas horas vagas, quase sempre para resolver um problema meu.
 </p>
 
 ---
