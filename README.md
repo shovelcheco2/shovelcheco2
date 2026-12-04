@@ -1,7 +1,7 @@
 <h1 align="center">Shovelcheco</h1>
 
 <p align="center">
-  <b>Medicina @ UNIVASF</b> 🇧🇷<br>
+  <b>Médico · UNIVASF</b> 🇧🇷<br>
   Faço ferramentas que eu mesmo uso. Às vezes alguém mais usa também.
 </p>
 
