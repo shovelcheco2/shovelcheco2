@@ -15,7 +15,7 @@
 
 | | |
 |---|---|
-| **[Verso](https://github.com/shovelcheco2/verso)** | Letras sincronizadas para o Spotify, com fila, busca e playlists. Roda no navegador e no Android Auto. [Abrir →](https://shovelcheco2.github.io/verso/) |
+| **[Verso](https://github.com/shovelcheco2/verso)** | Letras sincronizadas para o Spotify, com fila, busca e playlists. Funciona no navegador e no Android Auto. [Abrir no navegador →](https://shovelcheco2.github.io/verso/) |
 | **[Mosaico](https://github.com/shovelcheco2/mosaico)** | Slideshow em mosaico de fotos e vídeos para Linux, sem cortar nada. |
 | **[NotePlain](https://github.com/shovelcheco2/noteplain)** | Editor de texto puro e minimalista. Suas notas são arquivos `.txt`, nada mais. |
 
