@@ -15,7 +15,7 @@
 
 | | |
 |---|---|
-| **[Verso](https://github.com/shovelcheco2/verso)** | Letras sincronizadas para o Spotify, com fila, busca e playlists. Funciona no navegador e no Android Auto. [Abrir no navegador →](https://shovelcheco2.github.io/verso/) |
+| **[Verso](https://github.com/shovelcheco2/verso)** | Letras sincronizadas para o Spotify, com fila, busca e playlists. Funciona no navegador, web app e no Android Auto. [Abrir no navegador →](https://shovelcheco2.github.io/verso/) |
 | **[Mosaico](https://github.com/shovelcheco2/mosaico)** | Slideshow em mosaico de fotos e vídeos para Linux, sem cortar nada. |
 | **[Retomada](https://github.com/shovelcheco2/retomada)** | Extensão do GNOME que reabre os apps ao entrar na sessão, com cada janela no lugar em que estava, como no macOS. |
 | **[Dock Dodger](https://github.com/shovelcheco2/dock-dodger)** | Extensão do GNOME que impede janelas novas de abrirem atrás do dock ou fora da tela. |
