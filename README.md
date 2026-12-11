@@ -7,6 +7,14 @@
 
 ---
 
+### ⭐ Em destaque
+
+<a href="https://github.com/shovelcheco2/lume"><img src="https://raw.githubusercontent.com/shovelcheco2/lume/main/fastlane/metadata/android/pt-BR/images/icon.png" width="72" align="left" alt="Lume"></a>
+
+**[Lume](https://github.com/shovelcheco2/lume)**: galeria de fotos para Android com o visual do app de fotos do iOS 26 e comportamento nativo do Android. Memórias, busca por texto dentro das fotos, rostos, mapa, editor e tudo processado no aparelho, sem conta e sem nuvem. [Baixar →](https://github.com/shovelcheco2/lume/releases/latest)
+
+<br clear="left">
+
 ### 🩺 Saúde
 
 **[Pré-Natal PNZ](https://prenatalpnz.com.br)**: guia de consulta rápida para o pré-natal de risco habitual na Atenção Primária.
