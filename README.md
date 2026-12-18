@@ -32,6 +32,7 @@
 | <a href="https://github.com/shovelcheco2/noteplain"><img src="https://raw.githubusercontent.com/shovelcheco2/noteplain/main/src-tauri/icons/128x128.png" width="40" alt="NotePlain"></a> | **[NotePlain](https://github.com/shovelcheco2/noteplain)**: editor de texto puro e minimalista para Linux e Windows. Suas notas são arquivos `.txt`, nada mais. |
 | | **[Retomada](https://github.com/shovelcheco2/retomada)**: extensão do GNOME que reabre os apps ao entrar na sessão, com cada janela no lugar em que estava, como no macOS. |
 | | **[Dock Dodger](https://github.com/shovelcheco2/dock-dodger)**: extensão do GNOME que impede janelas novas de abrirem atrás do dock ou fora da tela. |
+| | **[Show Desktop Corner](https://github.com/shovelcheco2/show-desktop-corner)**: extensão do GNOME que mostra a área de trabalho ao levar o mouse ao canto inferior direito da tela. |
 
 ### Web e Android Auto
 
