@@ -17,37 +17,79 @@
 
 ### Saúde
 
-| | |
-|---|---|
-| <a href="https://prenatalpnz.com.br"><img src="https://raw.githubusercontent.com/shovelcheco2/prenatal-pnz/main/assets/images/apple-touch-icon.png" width="40" alt="Pré-Natal PNZ"></a> | **[Pré-Natal PNZ](https://prenatalpnz.com.br)**: guia de consulta rápida para o pré-natal de risco habitual na Atenção Primária. |
-| <a href="https://github.com/shovelcheco2/chamada-pacientes"><img src="https://raw.githubusercontent.com/shovelcheco2/chamada-pacientes/main/extensao/icones/icone-128.png" width="40" alt="Chamada de Pacientes"></a> | **[Chamada de Pacientes](https://github.com/shovelcheco2/chamada-pacientes)**: painel de chamada para a sala de espera da UBS, integrado ao PEC (e-SUS APS), com voz em português gerada offline num Raspberry Pi. |
+<table>
+  <tr>
+    <td><a href="https://prenatalpnz.com.br"><img src="https://raw.githubusercontent.com/shovelcheco2/prenatal-pnz/main/assets/images/apple-touch-icon.png" width="40" alt="Pré-Natal PNZ"></a></td>
+    <td><b><a href="https://prenatalpnz.com.br">Pré-Natal PNZ</a></b>: guia de consulta rápida para o pré-natal de risco habitual na Atenção Primária.</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/shovelcheco2/chamada-pacientes"><img src="https://raw.githubusercontent.com/shovelcheco2/chamada-pacientes/main/extensao/icones/icone-128.png" width="40" alt="Chamada de Pacientes"></a></td>
+    <td><b><a href="https://github.com/shovelcheco2/chamada-pacientes">Chamada de Pacientes</a></b>: painel de chamada para a sala de espera da UBS, integrado ao PEC (e-SUS APS), com voz em português gerada offline num Raspberry Pi.</td>
+  </tr>
+</table>
 
 ### Linux e GNOME
 
-| | |
-|---|---|
-| <a href="https://github.com/shovelcheco2/nexo"><img src="https://raw.githubusercontent.com/shovelcheco2/nexo/main/io.github.shovelcheco2.Nexo.svg" width="40" alt="Nexo"></a> | **[Nexo](https://github.com/shovelcheco2/nexo)**: busca rápida para o GNOME. Apps, arquivos, configurações, contas e notas pelo teclado. |
-| <a href="https://github.com/shovelcheco2/unveil"><img src="https://raw.githubusercontent.com/shovelcheco2/unveil/main/io.github.shovelcheco2.Unveil.svg" width="40" alt="Unveil"></a> | **[Unveil](https://github.com/shovelcheco2/unveil)**: prévia rápida de arquivos para o GNOME. Selecione no Nautilus e aperte Espaço, como no Quick Look do macOS. |
-| <a href="https://github.com/shovelcheco2/duplex"><img src="https://raw.githubusercontent.com/shovelcheco2/duplex/main/packaging/io.github.shovelcheco2.Duplex.svg" width="40" alt="Duplex"></a> | **[Duplex](https://github.com/shovelcheco2/duplex)**: conecta o celular Android ao GNOME pela rede local para trocar arquivos, textos e links, sem conta e sem nuvem. |
-| <a href="https://github.com/shovelcheco2/mosaico"><img src="https://raw.githubusercontent.com/shovelcheco2/mosaico/main/io.github.shovelcheco2.Mosaico.svg" width="40" alt="Mosaico"></a> | **[Mosaico](https://github.com/shovelcheco2/mosaico)**: slideshow em mosaico de fotos e vídeos para Linux, sem cortar nada. |
-| <a href="https://github.com/shovelcheco2/noteplain"><img src="https://raw.githubusercontent.com/shovelcheco2/noteplain/main/src-tauri/icons/128x128.png" width="40" alt="NotePlain"></a> | **[NotePlain](https://github.com/shovelcheco2/noteplain)**: editor de texto puro e minimalista para Linux e Windows. Suas notas são arquivos `.txt`, nada mais. |
-| <a href="https://github.com/shovelcheco2/retomada"><img src="https://raw.githubusercontent.com/shovelcheco2/retomada/main/docs/icone.svg" width="40" alt="Retomada"></a> | **[Retomada](https://github.com/shovelcheco2/retomada)**: extensão do GNOME que reabre os apps ao entrar na sessão, com cada janela no lugar em que estava, como no macOS. |
-| <a href="https://github.com/shovelcheco2/dock-dodger"><img src="https://raw.githubusercontent.com/shovelcheco2/dock-dodger/main/docs/icone.svg" width="40" alt="Dock Dodger"></a> | **[Dock Dodger](https://github.com/shovelcheco2/dock-dodger)**: extensão do GNOME que impede janelas novas de abrirem atrás do dock ou fora da tela. |
-| <a href="https://github.com/shovelcheco2/show-desktop-corner"><img src="https://raw.githubusercontent.com/shovelcheco2/show-desktop-corner/main/docs/icone.svg" width="40" alt="Show Desktop Corner"></a> | **[Show Desktop Corner](https://github.com/shovelcheco2/show-desktop-corner)**: extensão do GNOME que mostra a área de trabalho ao levar o mouse ao canto inferior direito da tela. |
-| <a href="https://github.com/shovelcheco2/shovelcheco-hub"><img src="https://raw.githubusercontent.com/shovelcheco2/shovelcheco-hub/main/io.github.shovelcheco2.Hub.svg" width="40" alt="Shovelcheco Hub"></a> | **[Shovelcheco Hub](https://github.com/shovelcheco2/shovelcheco-hub)**: vitrine dos meus apps. Instala, atualiza e remove os de Linux e GNOME com um clique. |
+<table>
+  <tr>
+    <td><a href="https://github.com/shovelcheco2/nexo"><img src="https://raw.githubusercontent.com/shovelcheco2/nexo/main/io.github.shovelcheco2.Nexo.svg" width="40" alt="Nexo"></a></td>
+    <td><b><a href="https://github.com/shovelcheco2/nexo">Nexo</a></b>: busca rápida para o GNOME. Apps, arquivos, configurações, contas e notas pelo teclado.</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/shovelcheco2/unveil"><img src="https://raw.githubusercontent.com/shovelcheco2/unveil/main/io.github.shovelcheco2.Unveil.svg" width="40" alt="Unveil"></a></td>
+    <td><b><a href="https://github.com/shovelcheco2/unveil">Unveil</a></b>: prévia rápida de arquivos para o GNOME. Selecione no Nautilus e aperte Espaço, como no Quick Look do macOS.</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/shovelcheco2/duplex"><img src="https://raw.githubusercontent.com/shovelcheco2/duplex/main/packaging/io.github.shovelcheco2.Duplex.svg" width="40" alt="Duplex"></a></td>
+    <td><b><a href="https://github.com/shovelcheco2/duplex">Duplex</a></b>: conecta o celular Android ao GNOME pela rede local para trocar arquivos, textos e links, sem conta e sem nuvem.</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/shovelcheco2/mosaico"><img src="https://raw.githubusercontent.com/shovelcheco2/mosaico/main/io.github.shovelcheco2.Mosaico.svg" width="40" alt="Mosaico"></a></td>
+    <td><b><a href="https://github.com/shovelcheco2/mosaico">Mosaico</a></b>: slideshow em mosaico de fotos e vídeos para Linux, sem cortar nada.</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/shovelcheco2/noteplain"><img src="https://raw.githubusercontent.com/shovelcheco2/noteplain/main/src-tauri/icons/128x128.png" width="40" alt="NotePlain"></a></td>
+    <td><b><a href="https://github.com/shovelcheco2/noteplain">NotePlain</a></b>: editor de texto puro e minimalista para Linux e Windows. Suas notas são arquivos <code>.txt</code>, nada mais.</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/shovelcheco2/retomada"><img src="https://raw.githubusercontent.com/shovelcheco2/retomada/main/docs/icone.svg" width="40" alt="Retomada"></a></td>
+    <td><b><a href="https://github.com/shovelcheco2/retomada">Retomada</a></b>: extensão do GNOME que reabre os apps ao entrar na sessão, com cada janela no lugar em que estava, como no macOS.</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/shovelcheco2/dock-dodger"><img src="https://raw.githubusercontent.com/shovelcheco2/dock-dodger/main/docs/icone.svg" width="40" alt="Dock Dodger"></a></td>
+    <td><b><a href="https://github.com/shovelcheco2/dock-dodger">Dock Dodger</a></b>: extensão do GNOME que impede janelas novas de abrirem atrás do dock ou fora da tela.</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/shovelcheco2/show-desktop-corner"><img src="https://raw.githubusercontent.com/shovelcheco2/show-desktop-corner/main/docs/icone.svg" width="40" alt="Show Desktop Corner"></a></td>
+    <td><b><a href="https://github.com/shovelcheco2/show-desktop-corner">Show Desktop Corner</a></b>: extensão do GNOME que mostra a área de trabalho ao levar o mouse ao canto inferior direito da tela.</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/shovelcheco2/shovelcheco-hub"><img src="https://raw.githubusercontent.com/shovelcheco2/shovelcheco-hub/main/io.github.shovelcheco2.Hub.svg" width="40" alt="Shovelcheco Hub"></a></td>
+    <td><b><a href="https://github.com/shovelcheco2/shovelcheco-hub">Shovelcheco Hub</a></b>: vitrine dos meus apps. Instala, atualiza e remove os de Linux e GNOME com um clique.</td>
+  </tr>
+</table>
 
 ### Mods do Herdr
 
-| | |
-|---|---|
-| <a href="https://github.com/shovelcheco2/jsmd-herdr-mod/tree/limites-no-topo"><img src="https://raw.githubusercontent.com/shovelcheco2/jsmd-herdr-mod/main/mod/jsmd-herdr/icones/jsmd.svg" width="40" alt="jsmd-herdr"></a> | **[jsmd-herdr](https://github.com/shovelcheco2/jsmd-herdr-mod/tree/limites-no-topo)**: fork do mod de [João Miranda](https://github.com/JoaoMiranda11/jsmd-herdr-mod) para trabalhar com vários agentes de código no Herdr, com os limites das contas no topo e filtro de sessões na barra lateral. |
-| <a href="https://github.com/shovelcheco2/herdr-spotify-mini-linux"><img src="https://raw.githubusercontent.com/shovelcheco2/herdr-spotify-mini-linux/main/icone.svg" width="40" alt="Spotify Mini"></a> | **[Spotify Mini](https://github.com/shovelcheco2/herdr-spotify-mini-linux)**: controla o Spotify no Herdr para Linux, com busca, playlists, fila de reprodução e Spotify Connect. |
+<table>
+  <tr>
+    <td><a href="https://github.com/shovelcheco2/jsmd-herdr-mod/tree/limites-no-topo"><img src="https://raw.githubusercontent.com/shovelcheco2/jsmd-herdr-mod/main/mod/jsmd-herdr/icones/jsmd.svg" width="40" alt="jsmd-herdr"></a></td>
+    <td><b><a href="https://github.com/shovelcheco2/jsmd-herdr-mod/tree/limites-no-topo">jsmd-herdr</a></b>: fork do mod de <a href="https://github.com/JoaoMiranda11/jsmd-herdr-mod">João Miranda</a> para trabalhar com vários agentes de código no Herdr, com os limites das contas no topo e filtro de sessões na barra lateral.</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/shovelcheco2/herdr-spotify-mini-linux"><img src="https://raw.githubusercontent.com/shovelcheco2/herdr-spotify-mini-linux/main/icone.svg" width="40" alt="Spotify Mini"></a></td>
+    <td><b><a href="https://github.com/shovelcheco2/herdr-spotify-mini-linux">Spotify Mini</a></b>: controla o Spotify no Herdr para Linux, com busca, playlists, fila de reprodução e Spotify Connect.</td>
+  </tr>
+</table>
 
 ### Web e Android Auto
 
-| | |
-|---|---|
-| <a href="https://github.com/shovelcheco2/verso"><img src="https://raw.githubusercontent.com/shovelcheco2/verso/main/public/icon.svg" width="40" alt="Verso"></a> | **[Verso](https://github.com/shovelcheco2/verso)**: letras sincronizadas para o Spotify, com fila, busca e playlists. Funciona no navegador, como web app e no Android Auto. [Abrir no navegador →](https://shovelcheco2.github.io/verso/) |
+<table>
+  <tr>
+    <td><a href="https://github.com/shovelcheco2/verso"><img src="https://raw.githubusercontent.com/shovelcheco2/verso/main/public/icon.svg" width="40" alt="Verso"></a></td>
+    <td><b><a href="https://github.com/shovelcheco2/verso">Verso</a></b>: letras sincronizadas para o Spotify, com fila, busca e playlists. Funciona no navegador, como web app e no Android Auto. <a href="https://shovelcheco2.github.io/verso/">Abrir no navegador →</a></td>
+  </tr>
+</table>
 
 <p align="center"><a href="https://github.com/shovelcheco2?tab=repositories&type=source">Todos os projetos →</a></p>
 
