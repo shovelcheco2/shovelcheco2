@@ -34,6 +34,7 @@
 | <a href="https://github.com/shovelcheco2/retomada"><img src="https://raw.githubusercontent.com/shovelcheco2/retomada/main/docs/icone.svg" width="40" alt="Retomada"></a> | **[Retomada](https://github.com/shovelcheco2/retomada)**: extensão do GNOME que reabre os apps ao entrar na sessão, com cada janela no lugar em que estava, como no macOS. |
 | <a href="https://github.com/shovelcheco2/dock-dodger"><img src="https://raw.githubusercontent.com/shovelcheco2/dock-dodger/main/docs/icone.svg" width="40" alt="Dock Dodger"></a> | **[Dock Dodger](https://github.com/shovelcheco2/dock-dodger)**: extensão do GNOME que impede janelas novas de abrirem atrás do dock ou fora da tela. |
 | <a href="https://github.com/shovelcheco2/show-desktop-corner"><img src="https://raw.githubusercontent.com/shovelcheco2/show-desktop-corner/main/docs/icone.svg" width="40" alt="Show Desktop Corner"></a> | **[Show Desktop Corner](https://github.com/shovelcheco2/show-desktop-corner)**: extensão do GNOME que mostra a área de trabalho ao levar o mouse ao canto inferior direito da tela. |
+| <a href="https://github.com/shovelcheco2/shovelcheco-hub"><img src="https://raw.githubusercontent.com/shovelcheco2/shovelcheco-hub/main/io.github.shovelcheco2.Hub.svg" width="40" alt="Shovelcheco Hub"></a> | **[Shovelcheco Hub](https://github.com/shovelcheco2/shovelcheco-hub)**: vitrine dos meus apps. Instala, atualiza e remove os de Linux e GNOME com um clique. |
 
 ### Web e Android Auto
 
