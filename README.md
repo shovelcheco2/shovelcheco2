@@ -15,12 +15,6 @@
 
 <br clear="left">
 
-<a href="https://github.com/shovelcheco2/herdr-spotify-mini-linux"><img src="https://raw.githubusercontent.com/shovelcheco2/herdr-spotify-mini-linux/main/icone.svg" width="72" align="left" alt="Spotify Mini"></a>
-
-**[Spotify Mini](https://github.com/shovelcheco2/herdr-spotify-mini-linux)**: adaptação para Linux do [Spotify Mini de Stefano Ginella](https://github.com/stefanoginella/herdr-powertools/blob/main/docs/spotify-mini.md). Controle a reprodução na barra do Herdr. Com a conta conectada, dá para buscar músicas, ver a fila e trocar de dispositivo pelo Spotify Connect. [Instalar →](https://github.com/shovelcheco2/herdr-spotify-mini-linux#instalação)
-
-<br clear="left">
-
 ### Saúde
 
 | | |
@@ -36,12 +30,18 @@
 | <a href="https://github.com/shovelcheco2/unveil"><img src="https://raw.githubusercontent.com/shovelcheco2/unveil/main/io.github.shovelcheco2.Unveil.svg" width="40" alt="Unveil"></a> | **[Unveil](https://github.com/shovelcheco2/unveil)**: prévia rápida de arquivos para o GNOME. Selecione no Nautilus e aperte Espaço, como no Quick Look do macOS. |
 | <a href="https://github.com/shovelcheco2/duplex"><img src="https://raw.githubusercontent.com/shovelcheco2/duplex/main/packaging/io.github.shovelcheco2.Duplex.svg" width="40" alt="Duplex"></a> | **[Duplex](https://github.com/shovelcheco2/duplex)**: conecta o celular Android ao GNOME pela rede local para trocar arquivos, textos e links, sem conta e sem nuvem. |
 | <a href="https://github.com/shovelcheco2/mosaico"><img src="https://raw.githubusercontent.com/shovelcheco2/mosaico/main/io.github.shovelcheco2.Mosaico.svg" width="40" alt="Mosaico"></a> | **[Mosaico](https://github.com/shovelcheco2/mosaico)**: slideshow em mosaico de fotos e vídeos para Linux, sem cortar nada. |
-| <a href="https://github.com/shovelcheco2/herdr-spotify-mini-linux"><img src="https://raw.githubusercontent.com/shovelcheco2/herdr-spotify-mini-linux/main/icone.svg" width="40" alt="Spotify Mini"></a> | **[Spotify Mini](https://github.com/shovelcheco2/herdr-spotify-mini-linux)**: controla o Spotify no Herdr para Linux, com busca, playlists, fila de reprodução e Spotify Connect. |
 | <a href="https://github.com/shovelcheco2/noteplain"><img src="https://raw.githubusercontent.com/shovelcheco2/noteplain/main/src-tauri/icons/128x128.png" width="40" alt="NotePlain"></a> | **[NotePlain](https://github.com/shovelcheco2/noteplain)**: editor de texto puro e minimalista para Linux e Windows. Suas notas são arquivos `.txt`, nada mais. |
 | <a href="https://github.com/shovelcheco2/retomada"><img src="https://raw.githubusercontent.com/shovelcheco2/retomada/main/docs/icone.svg" width="40" alt="Retomada"></a> | **[Retomada](https://github.com/shovelcheco2/retomada)**: extensão do GNOME que reabre os apps ao entrar na sessão, com cada janela no lugar em que estava, como no macOS. |
 | <a href="https://github.com/shovelcheco2/dock-dodger"><img src="https://raw.githubusercontent.com/shovelcheco2/dock-dodger/main/docs/icone.svg" width="40" alt="Dock Dodger"></a> | **[Dock Dodger](https://github.com/shovelcheco2/dock-dodger)**: extensão do GNOME que impede janelas novas de abrirem atrás do dock ou fora da tela. |
 | <a href="https://github.com/shovelcheco2/show-desktop-corner"><img src="https://raw.githubusercontent.com/shovelcheco2/show-desktop-corner/main/docs/icone.svg" width="40" alt="Show Desktop Corner"></a> | **[Show Desktop Corner](https://github.com/shovelcheco2/show-desktop-corner)**: extensão do GNOME que mostra a área de trabalho ao levar o mouse ao canto inferior direito da tela. |
 | <a href="https://github.com/shovelcheco2/shovelcheco-hub"><img src="https://raw.githubusercontent.com/shovelcheco2/shovelcheco-hub/main/io.github.shovelcheco2.Hub.svg" width="40" alt="Shovelcheco Hub"></a> | **[Shovelcheco Hub](https://github.com/shovelcheco2/shovelcheco-hub)**: vitrine dos meus apps. Instala, atualiza e remove os de Linux e GNOME com um clique. |
+
+### Mods do Herdr
+
+| | |
+|---|---|
+| <a href="https://github.com/shovelcheco2/jsmd-herdr-mod/tree/limites-no-topo"><img src="https://raw.githubusercontent.com/shovelcheco2/jsmd-herdr-mod/main/mod/jsmd-herdr/icones/jsmd.svg" width="40" alt="jsmd-herdr"></a> | **[jsmd-herdr](https://github.com/shovelcheco2/jsmd-herdr-mod/tree/limites-no-topo)**: fork do mod de [João Miranda](https://github.com/JoaoMiranda11/jsmd-herdr-mod) para trabalhar com vários agentes de código no Herdr, com os limites das contas no topo e filtro de sessões na barra lateral. |
+| <a href="https://github.com/shovelcheco2/herdr-spotify-mini-linux"><img src="https://raw.githubusercontent.com/shovelcheco2/herdr-spotify-mini-linux/main/icone.svg" width="40" alt="Spotify Mini"></a> | **[Spotify Mini](https://github.com/shovelcheco2/herdr-spotify-mini-linux)**: controla o Spotify no Herdr para Linux, com busca, playlists, fila de reprodução e Spotify Connect. |
 
 ### Web e Android Auto
 
