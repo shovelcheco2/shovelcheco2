@@ -52,6 +52,10 @@
     <td><b><a href="https://github.com/shovelcheco2/noteplain">NotePlain</a></b>: editor de texto puro e minimalista para Linux e Windows. Suas notas são arquivos <code>.txt</code>, nada mais.</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/shovelcheco2/waytempo"><img src="https://raw.githubusercontent.com/shovelcheco2/waytempo/main/data/icones/hicolor/scalable/apps/io.github.shovelcheco2.Waytempo.svg" width="40" alt="Waytempo"></a></td>
+    <td><b><a href="https://github.com/shovelcheco2/waytempo">Waytempo</a></b>: rotas de estudo de programação para o GNOME, a partir de currículos abertos como o OSSU, com metas diárias que se ajustam à sua rotina de trabalho.</td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/shovelcheco2/retomada"><img src="https://raw.githubusercontent.com/shovelcheco2/retomada/main/docs/icone.svg" width="40" alt="Retomada"></a></td>
     <td><b><a href="https://github.com/shovelcheco2/retomada">Retomada</a></b>: extensão do GNOME que reabre os apps ao entrar na sessão, com cada janela no lugar em que estava, como no macOS.</td>
   </tr>
