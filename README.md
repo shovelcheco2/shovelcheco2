@@ -40,6 +40,10 @@
     <td><b><a href="https://github.com/shovelcheco2/unveil">Unveil</a></b>: prévia rápida de arquivos para o GNOME. Selecione no Nautilus e aperte Espaço, como no Quick Look do macOS.</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/shovelcheco2/linuxtosh"><img src="https://raw.githubusercontent.com/shovelcheco2/linuxtosh/main/io.github.shovelcheco2.Linuxtosh.svg" width="40" alt="Linuxtosh"></a></td>
+    <td><b><a href="https://github.com/shovelcheco2/linuxtosh">Linuxtosh</a></b>: aproxima o visual e o uso do macOS no Ubuntu com GNOME, em partes opcionais que podem ser desfeitas.</td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/shovelcheco2/duplex"><img src="https://raw.githubusercontent.com/shovelcheco2/duplex/main/packaging/io.github.shovelcheco2.Duplex.svg" width="40" alt="Duplex"></a></td>
     <td><b><a href="https://github.com/shovelcheco2/duplex">Duplex</a></b>: conecta o celular Android ao GNOME pela rede local para trocar arquivos, textos e links, sem conta e sem nuvem.</td>
   </tr>
